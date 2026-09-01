@@ -1,29 +1,27 @@
----
-layout: homepage
----
-
 ## About Me
 
-I am currently a research assistant in [MARS Lab](https://group.iiis.tsinghua.edu.cn/~marslab/#/) at [Tsinghua University](https://www.tsinghua.edu.cn/en/), working under the supervision of Prof. [Hang Zhao](https://hangzhaomit.github.io/). Since July 2023, I have also been collaborating closely with [Yiming Li](https://yimingli-page.github.io/). I received my bachelor’s degree in Artificial Intelligence from [Huazhong University of Science and Technology](https://english.hust.edu.cn/) (HUST). I was a research student at HUST from Mar. 2022 to Jul. 2023, advised by Prof. [Yang Xiao](https://scholar.google.com.tw/citations?hl=zh-CN&user=NeKBuXEAAAAJ).
+I am currently a PhD student at the [University of Hong Kong (HKU)](https://www.hku.hk/). I received my bachelor’s degree in Artificial Intelligence from [Huazhong University of Science and Technology (HUST)](https://english.hust.edu.cn/). Before joining HKU, I worked with Prof. [Hang Zhao](https://hangzhaomit.github.io/) at [Tsinghua University](https://www.tsinghua.edu.cn/en/), in close collaboration with [Yiming Li](https://yimingli-page.github.io/), and with Prof. [Yang Xiao](https://scholar.google.com.tw/citations?hl=zh-CN&user=NeKBuXEAAAAJ) at HUST.
 
-**I am seeking a Ph.D. position starting in Fall 2026. If you are interested in my profile, please feel free to reach out!**
+**[Contact]** If you'd like to chat about AI, research, basketball, badminton, or anything interesting, feel free to reach out via email at zgchen3302@connect.hku.hk or zgchen33@gmail.com.
 
 ## Research Interests
-- **3D/4D Perception:** 3D/4D Scene Understanding, Reconstruction and Tracking
-- **Embodied AI:** Manipulation (*e.g.,* VLA), Embodied World Models and Autonomous Driving
-- **Others:** Multimodal Learning, 3D Multimodal LLM
-<!-- - **Safe and Trustworthy Traffic Systems** -->
+- **3D/4D Perception:** Scene Understanding, Reconstruction, and Tracking
+- **Physical AI:** Manipulation, Embodied World Models, and Autonomous Driving
+
 
 ## News
-- **[Oct. 2025]** Our work [**DepthVLA**](https://arxiv.org/abs/2510.13375) is released.
-- **[Sep. 2025]** Our work [**SLAM-Former**](https://tsinghua-mars-lab.github.io/SLAM-Former/) is released.
-- **[Jun. 2025]** [**LONG3R**](https://zgchen33.github.io/LONG3R/) is accepted to ICCV 2025.
-- **[Jan. 2025]** [**TrackOcc**](https://github.com/Tsinghua-MARS-Lab/TrackOcc) is accepted to ICRA 2025.
-- **[Nov. 2023]** One paper about video gaze estimation has been accepted by IEEE SPL.
+- **[Aug. 2026]** ⭐ We release [**SLAMFormer-Infinity**](https://tsinghua-mars-lab.github.io/SLAMFormer-Infinity/).
+- **[Jun. 2026]** 🎉 [**SLAM-Former**](https://tsinghua-mars-lab.github.io/SLAM-Former/) is accepted to ECCV 2026.
+- **[Feb. 2026]** 🎉 [**Complet4R**](https://arxiv.org/abs/2603.27300) is accepted to CVPR 2026.
+- **[Jan. 2026]** 🎉 [**DepthVLA**](https://arxiv.org/abs/2510.13375) is accepted to ICRA 2026.
+- **[Oct. 2025]** ⭐ We release [**DepthVLA**](https://arxiv.org/abs/2510.13375).
+- **[Sep. 2025]** ⭐ We release [**SLAM-Former**](https://tsinghua-mars-lab.github.io/SLAM-Former/).
+- **[Jun. 2025]** 🎉 [**LONG3R**](https://zgchen33.github.io/LONG3R/) is accepted to ICCV 2025.
+- **[Jan. 2025]** 🎉 [**TrackOcc**](https://github.com/Tsinghua-MARS-Lab/TrackOcc) is accepted to ICRA 2025.
+- **[Nov. 2023]** 🎉 [**MCGaze**](https://github.com/zgchen33/MCGaze) is accepted to *IEEE Signal Processing Letters*.
 
 {% include_relative _includes/publications.md %}
 
-
-## Activities & Services
+## Services
 ### Reviewer
-**RAL, IROS and others**
+**CVPR, ECCV, NeurIPS, IROS, IEE RA-L, and others.**

@@ -1,8 +1,8 @@
 # Basic Information 
 title: Zhuoguang Chen
-position: Research Assistant
-affiliation: Tsinghua University
-email: zgchen33@gmail.com
+position: PhD Student
+affiliation: The University of Hong Kong
+email: zgchen3302@connect.hku.hk
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
@@ -21,8 +21,8 @@ github_link: https://github.com/zgchen33
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
 avatar: ./assets/img/me2.jpg
-favicon: ./assets/img/web_logo.svg
-favicon_dark: ./assets/img/web_logo.svg
+favicon: ./assets/img/sun.png
+favicon_dark: ./assets/img/moon.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
