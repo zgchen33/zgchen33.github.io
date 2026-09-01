@@ -4,7 +4,7 @@ main:
     authors: Zhijian Fang*, Weicheng Zheng*, Yijun Yuan*†, Weibang Wang, <strong>Zhuoguang Chen</strong>, Sun Chang, Junhao Huang, Kenan Li, Minghui Qin, Hang Zhao†
     conference_short: arXiv
     conference: arXiv preprint arXiv:2608.03429
-    pdf: https://arxiv.org/abs/2608.03429
+    paper: https://arxiv.org/abs/2608.03429
     page: https://tsinghua-mars-lab.github.io/SLAMFormer-Infinity/
     code: https://github.com/Tsinghua-MARS-Lab/SLAMFormer-Infinity
     image: assets/img/26_slamformer_infinity.png
@@ -13,7 +13,7 @@ main:
     authors: Yijun Yuan, <strong>Zhuoguang Chen</strong>, Kenan Li, Weibang Wang, Hang Zhao†
     conference_short: ECCV
     conference: European Conference on Computer Vision (ECCV), 2026
-    pdf: https://arxiv.org/abs/2509.16909
+    paper: https://arxiv.org/abs/2509.16909
     page: https://tsinghua-mars-lab.github.io/SLAM-Former
     code: https://github.com/Tsinghua-MARS-Lab/SLAM-Former
     image: assets/img/25_SLAM-Former.png
@@ -22,21 +22,21 @@ main:
     authors: Weibang Wang*, Kenan Li*, <strong>Zhuoguang Chen*</strong>, Yijun Yuan†, Hang Zhao†
     conference_short: CVPR
     conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026
-    pdf: https://arxiv.org/abs/2603.27300
+    paper: https://arxiv.org/abs/2603.27300
     image: assets/img/26_complet4r.png
 
   - title: 'DepthVLA: Enhancing Vision-Language-Action Models with Depth-Aware Spatial Reasoning'
     authors: Tianyuan Yuan, Yicheng Liu, Chenhao Lu, <strong>Zhuoguang Chen</strong>, Tao Jiang, Hang Zhao†
     conference_short: ICRA
     conference: IEEE International Conference on Robotics and Automation (ICRA), 2026
-    pdf: https://arxiv.org/abs/2510.13375
+    paper: https://arxiv.org/abs/2510.13375
     image: assets/img/25_DepthVLA.png
 
   - title: 'LONG3R: Long Sequence Streaming 3D Reconstruction'
     authors: <strong>Zhuoguang Chen*</strong>, Minghui Qin*, Tianyuan Yuan*, Zhe Liu, Hang Zhao†
     conference_short: ICCV
     conference: IEEE/CVF International Conference on Computer Vision (ICCV), 2025
-    pdf: https://arxiv.org/abs/2507.18255
+    paper: https://arxiv.org/abs/2507.18255
     page: https://zgchen33.github.io/LONG3R/
     image: assets/img/25_LONG3R.png
 
@@ -44,7 +44,7 @@ main:
     authors: <strong>Zhuoguang Chen*</strong>, Kenan Li*, Xiuyu Yang, Tao Jiang, Yiming Li, Hang Zhao†
     conference_short: ICRA
     conference: IEEE International Conference on Robotics and Automation (ICRA), 2025
-    pdf: https://arxiv.org/abs/2503.08471
+    paper: https://arxiv.org/abs/2503.08471
     code: https://github.com/Tsinghua-MARS-Lab/TrackOcc
     image: assets/img/TrackOccSuburban.gif
 
@@ -52,9 +52,8 @@ main:
     authors: Yiran Guan*, <strong>Zhuoguang Chen*</strong>, Wenzheng Zeng†, Zhiguo Cao, Yang Xiao†
     conference_short: IEEE SPL
     conference: IEEE Signal Processing Letters (IEEE SPL)
-    pdf: https://arxiv.org/pdf/2310.18131
+    paper: https://arxiv.org/abs/2310.18131
     code: https://github.com/zgchen33/MCGaze
-    bibtex: https://scholar.googleusercontent.com/scholar.bib?q=info:r9g5WMmHhxIJ:scholar.google.com/&output=citation&scisdr=ClGxy2E9EL_Ax8RW5og:AFWwaeYAAAAAZmRQ_ohEuUbGVZkhIle1Xtt2-lE&scisig=AFWwaeYAAAAAZmRQ_uTaVVJ5GgsGxdCHyAB6d1c&scisf=4&ct=citation&cd=-1&hl=zh-CN
     image: assets/img/MCGaze_demo.gif
 
 
