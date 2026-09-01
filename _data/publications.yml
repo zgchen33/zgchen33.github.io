@@ -21,6 +21,7 @@ main:
     conference_short: CVPR
     conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026
     pdf: https://arxiv.org/abs/2603.27300
+    code: https://zgchen33.github.io/
     image: assets/img/26_complet4r.png
 
   - title: 'DepthVLA: Enhancing Vision-Language-Action Models with Depth-Aware Spatial Reasoning'
@@ -28,6 +29,7 @@ main:
     conference_short: ICRA
     conference: IEEE International Conference on Robotics and Automation (ICRA), 2026
     pdf: https://arxiv.org/abs/2510.13375
+    code: https://zgchen33.github.io/
     image: assets/img/25_DepthVLA.png
 
   - title: 'LONG3R: Long Sequence Streaming 3D Reconstruction'
