@@ -5,6 +5,7 @@ main:
     conference_short: arXiv
     conference: arXiv preprint arXiv:2608.03429
     pdf: https://arxiv.org/abs/2608.03429
+    page: https://tsinghua-mars-lab.github.io/SLAMFormer-Infinity/
     code: https://github.com/Tsinghua-MARS-Lab/SLAMFormer-Infinity
     image: assets/img/26_slamformer_infinity.png
 
@@ -13,6 +14,7 @@ main:
     conference_short: ECCV
     conference: European Conference on Computer Vision (ECCV), 2026
     pdf: https://arxiv.org/abs/2509.16909
+    page: https://tsinghua-mars-lab.github.io/SLAM-Former
     code: https://github.com/Tsinghua-MARS-Lab/SLAM-Former
     image: assets/img/25_SLAM-Former.png
 
@@ -21,7 +23,6 @@ main:
     conference_short: CVPR
     conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026
     pdf: https://arxiv.org/abs/2603.27300
-    code: https://zgchen33.github.io/
     image: assets/img/26_complet4r.png
 
   - title: 'DepthVLA: Enhancing Vision-Language-Action Models with Depth-Aware Spatial Reasoning'
@@ -29,7 +30,6 @@ main:
     conference_short: ICRA
     conference: IEEE International Conference on Robotics and Automation (ICRA), 2026
     pdf: https://arxiv.org/abs/2510.13375
-    code: https://zgchen33.github.io/
     image: assets/img/25_DepthVLA.png
 
   - title: 'LONG3R: Long Sequence Streaming 3D Reconstruction'
@@ -37,7 +37,7 @@ main:
     conference_short: ICCV
     conference: IEEE/CVF International Conference on Computer Vision (ICCV), 2025
     pdf: https://arxiv.org/abs/2507.18255
-    code: https://github.com/zgchen33/LONG3R/
+    page: https://zgchen33.github.io/LONG3R/
     image: assets/img/25_LONG3R.png
 
   - title: 'TrackOcc: Camera-based 4D Panoptic Occupancy Tracking'
