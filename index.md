@@ -1,3 +1,7 @@
+---
+layout: homepage
+---
+
 ## About Me
 
 I am currently a PhD student at the [University of Hong Kong (HKU)](https://www.hku.hk/). I received my bachelor’s degree in Artificial Intelligence from [Huazhong University of Science and Technology (HUST)](https://english.hust.edu.cn/). Before joining HKU, I worked with Prof. [Hang Zhao](https://hangzhaomit.github.io/) at [Tsinghua University](https://www.tsinghua.edu.cn/en/), in close collaboration with [Yiming Li](https://yimingli-page.github.io/), and with Prof. [Yang Xiao](https://scholar.google.com.tw/citations?hl=zh-CN&user=NeKBuXEAAAAJ) at HUST.
