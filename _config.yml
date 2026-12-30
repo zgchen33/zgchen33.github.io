@@ -1,47 +1,44 @@
-# Basic Information 
+# Basic Information
 title: Zhuoguang Chen
 position: PhD Student
 affiliation: The University of Hong Kong
+affiliation_short: HKU
+affiliation_link: https://www.hku.hk/
+location: Hong Kong
 email: zgchen3302@connect.hku.hk
+secondary_email: zgchen33@gmail.com
 
 # Search Engine Optimization (SEO)
-# The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Zhuoguang Chen, HKU, Physical AI, Dexterous Manipulation, Tactile Sensing, World Models, 3D Perception, 4D Reconstruction, SLAM
+description: Zhuoguang Chen is a PhD student at the University of Hong Kong (HKU), working on Physical AI and 3D/4D Perception.
+canonical: https://zgchen33.github.io/
 
-# Links 
-# If you don't need one of them, you may delete the corresponding line.
+# Links
+# If you don't need one of them, you may delete or comment out the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=lMRlfcQAAAAJ&hl=en&oi=ao
 # cv_link: assets/files/curriculum_vitae.pdf
 github_link: https://github.com/zgchen33
 # linkedin: https://www.linkedin.com/
 # twitter: https://twitter.com/
 
-# Images (e.g., your profile picture and your website's favicon) 
-# "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
+# Images
+# "avatar" is shown by default; "avatar_hover" reveals on hover/tap (Easter egg).
+# "favicon" and "favicon_dark" are used for light and dark modes, respectively.
 avatar: ./assets/img/me2.jpg
+avatar_hover: ./assets/img/me1.jpg
 favicon: ./assets/img/sun.png
 favicon_dark: ./assets/img/moon.png
 
 # Footnote
-# You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
 enable_footnote: true
 
-# Auto Dark Mode
-# You may use the option to disable the automatic dark theme
+# Auto Dark Mode (also supports manual toggle)
 auto_dark_mode: true
 
 # Font
-# You can use this option to choose between Serif or Sans Serif fonts.
-font: "Serif" # or "Sans Serif"
-
-# Google Analytics ID
-# Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
+font: "Editorial"
 
 # Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
 remote_theme: zgchen33/zgchen33.github.io
 
 # The following files will be removed from the generated website.

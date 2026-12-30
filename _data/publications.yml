@@ -1,59 +1,148 @@
+# Publications data
+# Fields:
+#   selected: true/false (shown under the "Selected" filter tab)
+#   categories: list of "physical-ai" and/or "3d-4d-perception"
+#   image_fit: "cover" (for full-bleed photos/GIFs) or "contain" (for architecture diagrams on white bg)
+#   code: if omitted, renders a disabled "Code" button automatically (set hide_code: true to hide it)
+
 main:
 
   - title: 'SLAMFormer-Infinity: Infinite SLAM Transformer for Unbounded Frontend and Backend Processing'
     authors: Zhijian Fang*, Weicheng Zheng*, Yijun Yuan*†, Weibang Wang, <strong>Zhuoguang Chen</strong>, Sun Chang, Junhao Huang, Kenan Li, Minghui Qin, Hang Zhao†
-    conference_short: arXiv
+    conference_short: arXiv 2026
     conference: arXiv preprint arXiv:2608.03429
+    selected: true
+    categories:
+      - 3d-4d-perception
     paper: https://arxiv.org/abs/2608.03429
     page: https://tsinghua-mars-lab.github.io/SLAMFormer-Infinity/
     code: https://github.com/Tsinghua-MARS-Lab/SLAMFormer-Infinity
     image: assets/img/26_slamformer_infinity.png
+    image_fit: cover
+    tldr: First geometric SLAM transformer supporting unbounded long-range frontend and backend processing via memory-conditioned coordinate systems, scaling beyond 17 km trajectories.
+    bibtex: |
+      @article{fang2026slamformerinfinity,
+        title={SLAMFormer-Infinity: Infinite SLAM Transformer for Unbounded Frontend and Backend Processing},
+        author={Fang, Zhijian and Zheng, Weicheng and Yuan, Yijun and Wang, Weibang and Chen, Zhuoguang and Chang, Sun and Huang, Junhao and Li, Kenan and Qin, Minghui and Zhao, Hang},
+        journal={arXiv preprint arXiv:2608.03429},
+        year={2026}
+      }
 
   - title: 'SLAM-Former: Putting SLAM into One Transformer'
     authors: Yijun Yuan, <strong>Zhuoguang Chen</strong>, Kenan Li, Weibang Wang, Hang Zhao†
-    conference_short: ECCV
+    conference_short: ECCV 2026
     conference: European Conference on Computer Vision (ECCV), 2026
+    selected: true
+    categories:
+      - 3d-4d-perception
     paper: https://arxiv.org/abs/2509.16909
     page: https://tsinghua-mars-lab.github.io/SLAM-Former
     code: https://github.com/Tsinghua-MARS-Lab/SLAM-Former
     image: assets/img/25_SLAM-Former.png
+    image_fit: contain
+    tldr: Unifies dense monocular visual SLAM—both real-time incremental frontend tracking/mapping and globally consistent backend refinement—inside a single shared-weight transformer.
+    bibtex: |
+      @inproceedings{yuan2026slamformer,
+        title={SLAM-Former: Putting SLAM into One Transformer},
+        author={Yuan, Yijun and Chen, Zhuoguang and Li, Kenan and Wang, Weibang and Zhao, Hang},
+        booktitle={European Conference on Computer Vision (ECCV)},
+        year={2026}
+      }
 
   - title: 'Complet4R: Geometric Complete 4D Reconstruction'
     authors: Weibang Wang*, Kenan Li*, <strong>Zhuoguang Chen*</strong>, Yijun Yuan†, Hang Zhao†
-    conference_short: CVPR
+    conference_short: CVPR 2026
     conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026
+    selected: true
+    categories:
+      - 3d-4d-perception
     paper: https://arxiv.org/abs/2603.27300
     image: assets/img/26_complet4r.png
+    image_fit: contain
+    tldr: An end-to-end decoder-only transformer that jointly reconstructs and completes temporally coherent 4D dynamic scene geometry—including occluded regions—at every timestamp.
+    bibtex: |
+      @inproceedings{wang2026complet4r,
+        title={Complet4R: Geometric Complete 4D Reconstruction},
+        author={Wang, Weibang and Li, Kenan and Chen, Zhuoguang and Yuan, Yijun and Zhao, Hang},
+        booktitle={IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+        year={2026}
+      }
 
   - title: 'DepthVLA: Enhancing Vision-Language-Action Models with Depth-Aware Spatial Reasoning'
     authors: Tianyuan Yuan, Yicheng Liu, Chenhao Lu, <strong>Zhuoguang Chen</strong>, Tao Jiang, Hang Zhao†
-    conference_short: ICRA
+    conference_short: ICRA 2026
     conference: IEEE International Conference on Robotics and Automation (ICRA), 2026
+    selected: true
+    categories:
+      - physical-ai
     paper: https://arxiv.org/abs/2510.13375
     image: assets/img/25_DepthVLA.png
+    image_fit: contain
+    tldr: A mixture-of-transformers VLA architecture combining a VLM, pretrained depth expert, and action expert with shared attention to equip robotic manipulation with 3D spatial reasoning.
+    bibtex: |
+      @inproceedings{yuan2026depthvla,
+        title={DepthVLA: Enhancing Vision-Language-Action Models with Depth-Aware Spatial Reasoning},
+        author={Yuan, Tianyuan and Liu, Yicheng and Lu, Chenhao and Chen, Zhuoguang and Jiang, Tao and Zhao, Hang},
+        booktitle={IEEE International Conference on Robotics and Automation (ICRA)},
+        year={2026}
+      }
 
   - title: 'LONG3R: Long Sequence Streaming 3D Reconstruction'
     authors: <strong>Zhuoguang Chen*</strong>, Minghui Qin*, Tianyuan Yuan*, Zhe Liu, Hang Zhao†
-    conference_short: ICCV
+    conference_short: ICCV 2025
     conference: IEEE/CVF International Conference on Computer Vision (ICCV), 2025
+    selected: true
+    categories:
+      - 3d-4d-perception
     paper: https://arxiv.org/abs/2507.18255
     page: https://zgchen33.github.io/LONG3R/
     image: assets/img/25_LONG3R.png
+    image_fit: contain
+    tldr: Recurrent streaming multi-view 3D reconstruction using adaptive-resolution 3D spatio-temporal memory and memory gating for real-time inference over long image sequences.
+    bibtex: |
+      @inproceedings{chen2025long3r,
+        title={LONG3R: Long Sequence Streaming 3D Reconstruction},
+        author={Chen, Zhuoguang and Qin, Minghui and Yuan, Tianyuan and Liu, Zhe and Zhao, Hang},
+        booktitle={IEEE/CVF International Conference on Computer Vision (ICCV)},
+        year={2025}
+      }
 
   - title: 'TrackOcc: Camera-based 4D Panoptic Occupancy Tracking'
     authors: <strong>Zhuoguang Chen*</strong>, Kenan Li*, Xiuyu Yang, Tao Jiang, Yiming Li, Hang Zhao†
-    conference_short: ICRA
+    conference_short: ICRA 2025
     conference: IEEE International Conference on Robotics and Automation (ICRA), 2025
+    selected: true
+    categories:
+      - physical-ai
     paper: https://arxiv.org/abs/2503.08471
     code: https://github.com/Tsinghua-MARS-Lab/TrackOcc
     image: assets/img/TrackOccSuburban.gif
+    image_fit: cover
+    tldr: Introduces camera-based 4D panoptic occupancy tracking and an end-to-end streaming query-propagation model for simultaneous 3D voxel occupancy segmentation and instance tracking.
+    bibtex: |
+      @inproceedings{chen2025trackocc,
+        title={TrackOcc: Camera-based 4D Panoptic Occupancy Tracking},
+        author={Chen, Zhuoguang and Li, Kenan and Yang, Xiuyu and Jiang, Tao and Li, Yiming and Zhao, Hang},
+        booktitle={IEEE International Conference on Robotics and Automation (ICRA)},
+        year={2025}
+      }
 
-  - title: End-to-end Video Gaze Estimation via Capturing Head-face-eye Spatial-temporal Interaction Context
+  - title: 'End-to-end Video Gaze Estimation via Capturing Head-face-eye Spatial-temporal Interaction Context'
     authors: Yiran Guan*, <strong>Zhuoguang Chen*</strong>, Wenzheng Zeng†, Zhiguo Cao, Yang Xiao†
     conference_short: IEEE SPL
-    conference: IEEE Signal Processing Letters (IEEE SPL)
+    conference: IEEE Signal Processing Letters (IEEE SPL), 2023
+    selected: true
+    categories:
+      - 3d-4d-perception
     paper: https://arxiv.org/abs/2310.18131
     code: https://github.com/zgchen33/MCGaze
     image: assets/img/MCGaze_demo.gif
-
-
+    image_fit: cover
+    tldr: MCGaze jointly performs head-face-eye clue localization and video gaze estimation end-to-end by exchanging spatial-temporal interaction context across global and local cues.
+    bibtex: |
+      @article{guan2023mcgaze,
+        title={End-to-end Video Gaze Estimation via Capturing Head-face-eye Spatial-temporal Interaction Context},
+        author={Guan, Yiran and Chen, Zhuoguang and Zeng, Wenzheng and Cao, Zhiguo and Xiao, Yang},
+        journal={IEEE Signal Processing Letters},
+        year={2023}
+      }
