@@ -956,11 +956,11 @@ html[data-theme="dark"] .theme-toggle-btn .icon-moon {
 
 .action-pill-disabled,
 .action-pill-disabled:hover {
-  opacity: 0.42;
+  opacity: 1;
   cursor: not-allowed;
-  background: transparent;
+  background: var(--bg-subtle);
   border-color: var(--border);
-  color: var(--text-muted);
+  color: var(--text);
 }
 
 .action-pill-disabled svg,
